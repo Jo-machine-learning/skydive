@@ -43,6 +43,6 @@ For development, run **node node_modules/electron/install.js** after installing 
 
 ## Credits and license
 
-Copyright (c) 2026 JAW John amin for local modifications. Based on [Opensky](https://github.com/saadkamal/opensky), Copyright (c) 2026 Saad Kamal and Opensky contributors. Distributed under the [MIT License](LICENSE). Third-party components retain their respective licenses.
+Copyright (c) 2026 JAW John amin for local modifications
 
 [Upstream documentation](README.upstream.md)
