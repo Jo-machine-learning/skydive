@@ -43,6 +43,6 @@ For development, run **node node_modules/electron/install.js** after installing 
 
 ## Credits and license
 
-Copyright (c) 2026 JAW John amin for local modifications
+Copyright (c) 2026 JAW 
 
 [Upstream documentation](README.upstream.md)
