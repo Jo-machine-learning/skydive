@@ -45,4 +45,4 @@ For development, run **node node_modules/electron/install.js** after installing 
 
 Copyright (c) 2026 JAW 
 
-[Upstream documentation](README.upstream.md)
+
